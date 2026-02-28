@@ -1,0 +1,101 @@
+[
+  {
+    "ContainingType": "pfa__.net.Controllers.EquipementController",
+    "Method": "SupprimerEquipe",
+    "RelativePath": "api/equipement/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "pfa__.net.Controllers.EquipementController",
+    "Method": "GetEquipementTypes",
+    "RelativePath": "api/equipementtypes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "pfa__.net.Controllers.PieceController",
+    "Method": "AddPiece",
+    "RelativePath": "api/piece",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "pfa__.net.DTO.AddPieceDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "pfa__.net.Controllers.PieceController",
+    "Method": "SupprimerPiece",
+    "RelativePath": "api/piece/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "pfa__.net.Controllers.EquipementController",
+    "Method": "AddEquipement",
+    "RelativePath": "api/piece/{pieceId}/equipement",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pieceId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "pfa__.net.DTO.AddEquipementDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "pfa__.net.Controllers.PieceController",
+    "Method": "GetPiecesByUser",
+    "RelativePath": "api/pieces",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "pfa__.net.Controllers.PieceController",
+    "Method": "GetPieceTypes",
+    "RelativePath": "api/piecetypes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
